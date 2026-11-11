@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WordPuzzle.Web/WordPuzzle.Web.csproj" />
+  <Project Path="WordPuzzle/WordPuzzle.csproj" />
+</Solution>
