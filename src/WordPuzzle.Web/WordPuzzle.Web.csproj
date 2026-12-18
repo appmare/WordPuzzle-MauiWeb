@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\WordPuzzle\WordPuzzle.csproj" />
-    <PackageReference Include="AppMare.MauiWeb" Version="1.0.7" />
+    <PackageReference Include="AppMare.MauiWeb" Version="1.0.8" />
   </ItemGroup>
 
   <ItemGroup>
